@@ -4,7 +4,7 @@ API REST desarrollada para la administración del catálogo de productos y la ti
 
 ## Tecnologías y Dependencias
 
-El proyecto utiliza **Node.js** con sintaxis de **ESModules** (`"type": "module"`).
+El proyecto utiliza **Node.js** con sintaxis de **ESModules** (`"type": "module"`). 
 
 - **Express**: servidor HTTP y enrutamiento.
 - **Firebase**: conexión a Firestore para persistencia de datos.
